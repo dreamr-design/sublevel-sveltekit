@@ -1,0 +1,1 @@
+export const load = () => ({"title":"Pricing · Sublevel Audio","description":"Credits-based plans for royalty-free sample packs, a Booth tier for DJ tools, or single packs with no subscription. Credits roll over, and every sound is yours to keep."});

@@ -1,0 +1,1 @@
+export const load = () => ({"title":"About · Sublevel Audio","description":"Sublevel is a label and collective of 26 club producers and DJs in Rotterdam and Montréal, making royalty-free sample packs and DJ tools since 2016."});
